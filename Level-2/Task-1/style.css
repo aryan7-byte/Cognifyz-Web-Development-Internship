@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+
+    min-height:100vh;
+
+}
+
+h1{
+
+    font-weight:700;
+
+}
+
+.skill-card{
+
+    border:none;
+
+    border-radius:18px;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.skill-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.25);
+
+}
+
+.card-body{
+
+    padding:40px 25px;
+
+}
+
+.card h3{
+
+    margin-top:20px;
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#555;
+
+}
+
+.text-purple{
+
+    color:#7952b3;
+
+}

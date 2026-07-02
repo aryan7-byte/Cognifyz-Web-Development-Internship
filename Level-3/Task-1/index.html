@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Interactive Image Gallery</h1>
+
+        <p>Click any image to preview it below.</p>
+
+        <div class="gallery">
+
+            <img src="images/img1.jpg" onclick="changeImage(this)">
+            <img src="images/img2.jpg" onclick="changeImage(this)">
+            <img src="images/img3.jpg" onclick="changeImage(this)">
+            <img src="images/img4.jpg" onclick="changeImage(this)">
+            <img src="images/img5.jpg" onclick="changeImage(this)">
+            <img src="images/img6.jpg" onclick="changeImage(this)">
+
+        </div>
+
+        <div class="preview">
+
+            <img id="largeImage" src="images/img1.jpg">
+
+        </div>
+
+        <h2>Automatic Slideshow</h2>
+
+        <div class="slideshow">
+
+            <img id="slideImage" src="images/img1.jpg">
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
